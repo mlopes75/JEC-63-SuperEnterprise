@@ -1,8 +1,9 @@
 # 💎 JEC-63 SuperEnterprise — 63-Bit Sign-Safe Temporal & Metadata Engine
 
-![Status](https://shields.io)
-![Architecture](https://shields.io)
-![Stack](https://shields.io)
+![Status](https://img.shields.io/badge/Status-v1.0.0_Sign--Safe-238636?style=for-the-badge)
+![Architecture](https://img.shields.io/badge/Bits-63_Positive_%2B_Bit_63_Guard-58a6ff?style=for-the-badge)
+![Stack](https://img.shields.io/badge/Stack-Dart_%7C_Solidity_EVM-0F172A?style=for-the-badge)
+
 
 > **🇺🇸 English Summary below** | Evolução *Sign-Safe* (63 bits sempre positivos) do algoritmo **Julia Epoch Compact (JEC)** para **Dart** e **Solidity (EVM)**, eliminando divergências de ordenação entre plataformas *signed* (`int64`, `BIGINT`, `long`) e *unsigned* (`uint64`).
 
