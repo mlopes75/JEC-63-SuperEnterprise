@@ -1,0 +1,9 @@
+﻿name: jec_63_superenterprise
+description: JEC-63 SuperEnterprise 63-bit Sign-Safe Engine.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
